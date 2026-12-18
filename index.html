@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HiraethWeb</title>
+    
+    <!-- Google Fonts Import -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arvo:wght@400;700&family=Lora:wght@400;500;600;700&family=Open+Sans:wght@400;600;700&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN and Configuration -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              'lora': ['Lora', 'serif'],
+              'arvo': ['Arvo', 'serif'],
+              'open-sans': ['Open Sans', 'sans-serif'],
+              'raleway': ['Raleway', 'sans-serif'],
+            },
+            colors: {
+              // HiraethWeb Lights Palette
+              'h-white': '#FAF9F6',
+              'h-yellow': '#F7DDA4',
+              'h-sage': '#CFD1AD',
+              'h-lt-teal': '#A7C4B5',
+              'h-md-teal': '#98B2AD',
+              'h-blue-gray': '#89A0A5',
+              'h-slate-blue': '#6A7B94',
+              'h-dark-gray': '#3C4043',
+              'h-pink': '#E79191',
+              'h-green': '#4F7942',
+              // HiraethWeb Darks Palette
+              'h-near-black': '#282C31',
+              'h-charcoal': '#515861',
+              'h-slate-gray': '#65707F',
+              'h-dusty-blue': '#8D9FBB',
+              'h-lt-slate-blue': '#9AB2B8',
+            },
+            keyframes: {
+              fadeIn: {
+                '0%': { opacity: '0' },
+                '100%': { opacity: '1' },
+              }
+            },
+            animation: {
+              'fade-in': 'fadeIn 0.5s ease-out forwards',
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@18.2.0",
+    "react-dom/client": "https://esm.sh/react-dom@18.2.0/client",
+    "@google/genai": "https://esm.sh/@google/genai",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
